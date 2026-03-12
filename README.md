@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Daniel Wisniewski
 
-<!--
-**danielwisniewski-dev/danielwisniewski-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Air Force leader and data analyst focused on building tools that solve real operational problems.
 
-Here are some ideas to get you started:
+I specialize in turning messy operational data into clear dashboards, automation, and decision-support tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+- Retirement planning simulation tool
+- Spanish learning flashcard system
+- Personal data portfolio website
+
+## Skills
+
+Power BI • DAX • Power Query (M)  
+Power Apps • Power Automate  
+Data Analysis • Data Modeling  
+ETL / Data Pipelines
+
+## Connect
+
+LinkedIn: https://linkedin.com/in/danielwisniewski-dev  
+Website: https://danielwisniewski.dev
